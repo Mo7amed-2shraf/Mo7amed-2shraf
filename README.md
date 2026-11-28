@@ -1,79 +1,48 @@
-<h1 align="center">Hi 👋, I'm Mohamed Ashraf</h1>
+<h1 align='center'>Hi 👋, I'm Mohamed Ashraf</h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:0077FF&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=30&fontColor=ffffff" />
+<p align='center'>
+  <img src='https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:0077FF&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=30&fontColor=ffffff' />
 </p>
 
-<p align="center">
-  <b>AI & Data Science Developer</b><br>
+<p align='center'>
+  <b>AI/ML Engineer</b><br>
   Machine Learning | Deep Learning | NLP | Data Analysis
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&center=true&vCenter=true&lines=AI+Developer;Data+Science+Engineer;Machine+Learning+Specialist;Deep+Learning+Enthusiast" />
+<p align='center'>
+  <img src='https://readme-typing-svg.herokuapp.com?color=00C2FF&center=true&vCenter=true&lines=AI+Developer;Data+Science+Engineer;Machine+Learning+Specialist;Deep+Learning+Enthusiast' />
 </p>
 
 ---
 
-<h2>🚀 About Me</h2>
-<ul>
-  <li>💡 Building intelligent systems using Machine Learning & Deep Learning</li>
-  <li>📊 Strong focus on data analysis, insights, and modeling</li>
-  <li>🧠 Experience with NLP and text-based AI systems</li>
-  <li>⚡ Passionate about scalable and real-world AI solutions</li>
-</ul>
+## About me
 
----
+I work end to end: cleaning and exploring data, engineering features, training and evaluating models, then putting a usable interface on top.
 
-<h2>🛠️ Tech Stack</h2>
+## What I work with
 
-<h3>💻 Programming Languages</h3>
-<p>
-  Python | C++ | Kotlin | Java
-</p>
+- **Languages:** Python, SQL, C++, Kotlin, Java
+- **Machine learning:** scikit-learn, XGBoost, LightGBM, CatBoost, pandas, NumPy
+- **Deep learning:** PyTorch, TensorFlow / Keras
+- **NLP:** NLTK, spaCy, Transformers (Hugging Face) - text cleaning, classification, topic modeling
+- **Visualization and apps:** Matplotlib, Seaborn, Plotly, Streamlit
 
-<h3>📊 Data Science & Visualization</h3>
-<p>
-  Pandas | NumPy | Matplotlib | Seaborn | Plotly
-</p>
+## Experience
 
-<h3>🤖 Machine Learning</h3>
-<p>
-  Scikit-learn | XGBoost | LightGBM | CatBoost
-</p>
+- **Freelance machine learning work - about one year.** Building and evaluating models and doing data analysis for clients.
+- **Graduation project - cardiovascular disease risk prediction.** 70,000 patient records: EDA and feature engineering, Logistic Regression / Random Forest / XGBoost with GridSearchCV, a custom DNN, a Wide & Deep model and an autoencoder, clustering (KMeans, DBSCAN, hierarchical), PCA and t-SNE, a statistical comparison of models, and a Streamlit dashboard.
+- **NLP pipeline** - multi-class sentiment classification and LDA topic modeling on social-media text.
 
-<h3>🧠 Deep Learning</h3>
-<p>
-  TensorFlow | Keras | PyTorch
-</p>
+## Currently learning
 
-<h3>🗣️ NLP</h3>
-<p>
-  NLTK | SpaCy | Transformers (Hugging Face)
-</p>
+Generative AI and Agentic AI.
 
----
+## Featured project
 
-<h2>📌 Projects</h2>
-<p>
-  🚧 Coming Soon...
-</p>
+[Cardiovascular Disease Risk Prediction](https://github.com/Mo7amed-2shraf/Cardiovascular-Disease-Risk-Prediction) - risk prediction on 70K patient records with classical ML, deep learning and a Streamlit dashboard.
 
----
+## Contact
 
-<h2>📫 Contact</h2>
-<p>
-  📧 Email: ettee35355@gmail.com <br>
-  Email 2:mohamedashraf2104@icloud.com
-  💼 LinkedIn: www.linkedin.com/in/mohamed-ashraf-8201a034b
-  portfolio:https://proto-ask-data.lovable.app
-  
-</p>
-
----
-
-<p align="center">
-  <i>"Turning data into intelligence 🚀"</i>
-</p>
-
-
+- LinkedIn: [linkedin.com/in/mohamed-ashraf-8201a034b](https://www.linkedin.com/in/mohamed-ashraf-8201a034b)
+- Portfolio: [proto-ask-data.lovable.app](https://proto-ask-data.lovable.app)
+- Email: [ettee35355@gmail.com](mailto:ettee35355@gmail.com)
